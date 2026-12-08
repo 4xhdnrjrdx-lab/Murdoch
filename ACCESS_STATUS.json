@@ -33,10 +33,10 @@
       "BUS334": true
     },
     "enrolment_check": {
-      "checked_at": "2026-10-19T13:34:03.858964+04:00",
+      "checked_at": "2026-12-08T17:24:09.223032+04:00",
       "result": "ok",
-      "scope": "Own course list only; four current BUS units match registry. Course assessment check timestamps unchanged.",
-      "evidence": "Archive/Correspondence/2026-10-19_degree-progress.json"
+      "scope": "Own identity and enrolled course list only; not an official academic transcript.",
+      "evidence": "Archive/Correspondence/2026-12-08_study-plan-reconciliation.json"
     },
     "independent_subject_checks": {
       "BUS334": {
@@ -213,16 +213,22 @@
         "evidence": "Archive/Correspondence/2026-10-20_august-2027-completion-request.json"
       },
       "latest_reply": {
-        "checked_at": "2026-10-27T14:18:58.619760+04:00",
-        "message_date": "2026-10-26",
-        "evidence": "Archive/Correspondence/2026-10-26_student-services-study-plan-reply.json",
+        "checked_at": "2026-12-08T17:25:08+04:00",
+        "message_date": "2026-12-07",
+        "evidence": "Archive/Correspondence/2026-12-08_study-plan-reconciliation.json",
         "waiver_approved": false,
-        "approved_updated_plan_received": false
+        "approved_updated_plan_received": false,
+        "latest_personal_plan_date": "2026-08-05"
       },
       "latest_search": {
-        "checked_at": "2026-11-10T15:01:17+04:00",
-        "new_approved_plan_found": false,
-        "evidence": "Archive/Correspondence/2026-11-10_study-status.json"
+        "checked_at": "2026-12-08T17:25:08+04:00",
+        "scope": "University emails about study/course plans and results. Relevant December replies and August personal plan read in full.",
+        "evidence": "Archive/Correspondence/2026-12-08_study-plan-reconciliation.json"
+      },
+      "results_release_notice": {
+        "message_date": "2026-12-07",
+        "undergraduate_results_from": "2027-01-04",
+        "evidence": "Archive/Correspondence/2026-12-08_study-plan-reconciliation.json"
       }
     },
     "evidence": "Archive/Correspondence/2026-11-10_study-status.json",

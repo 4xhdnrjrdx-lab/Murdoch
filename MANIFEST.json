@@ -23,8 +23,8 @@
     },
     {
       "path": "ACCESS_STATUS.json",
-      "bytes": 15653,
-      "sha256": "9a2abd67a72e91b7e87bc90801e2713c8f5c13b47e85f0911f26b7aee33053fc",
+      "bytes": 16005,
+      "sha256": "afacec190f0fbdd6d62c96f00f2212b65d24ace09c51852537f39265ccf52163",
       "storage": "git"
     },
     {
@@ -196,6 +196,12 @@
       "storage": "git"
     },
     {
+      "path": "Archive/Correspondence/2026-12-08_study-plan-reconciliation.json",
+      "bytes": 7204,
+      "sha256": "de5edbe68c3ce6e6e6fe094dd0f31433805abf2f31a62b186686c675f91a3b82",
+      "storage": "git"
+    },
+    {
       "path": "Archive/Correspondence/Attachments/2026-10-26_StudentServices_WaiveUnitPrereq_form.pdf",
       "bytes": 111402,
       "sha256": "52a4c86782ebf41f85f6a95b86f9427d59033131f86a95deb700d0f37fd8c8f2",
@@ -205,6 +211,18 @@
       "path": "Archive/Correspondence/Attachments/2026-10-29_Murdoch_Dubai_Payment_Options.pdf",
       "bytes": 152731,
       "sha256": "47568bb36f4311de6b008ea1b8ec5941ec0e555b6397508fa69f0311207b5a4b",
+      "storage": "git"
+    },
+    {
+      "path": "Archive/Correspondence/Attachments/2026-12-08_StudentServices_study-plan-reply.jpg",
+      "bytes": 143295,
+      "sha256": "b1c327ac88eed87b1600b14be1b44f2db82365b9f457856389fb2198c8f5ff01",
+      "storage": "git"
+    },
+    {
+      "path": "Archive/Correspondence/Attachments/2026-12-08_User_previous-course-plan.jpg",
+      "bytes": 248600,
+      "sha256": "3e27691102b7e125abf11dbb1ff7d3660c7977e56d7df53895113a3797cf3240",
       "storage": "git"
     },
     {
@@ -11189,8 +11207,8 @@
     },
     {
       "path": "Migration/GAPS.md",
-      "bytes": 10146,
-      "sha256": "557e8bd1ff4de9d136c4159dd9d16e8688f8c554c8e57f0939777092bde30604",
+      "bytes": 11211,
+      "sha256": "1625656229571d9a16d550d864be2ce49b1dfedc7ff6a550b1b065db4fd33898",
       "storage": "git"
     },
     {
@@ -11320,6 +11338,6 @@
       "storage": "git"
     }
   ],
-  "file_count": 1886,
-  "total_bytes": 937148016
+  "file_count": 1889,
+  "total_bytes": 937548532
 }
